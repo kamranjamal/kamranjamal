@@ -1,3 +1,4 @@
+
 <h1 align="center">Hi 👋, I'm Kamran Jamal</h1>
 
 <p align="center">
@@ -49,95 +50,98 @@
 
 ## 💼 Professional Experience
 
-### 🏢 Onyx Tech Solution  
+### 🏢 Onyx Tech Solution
 **Full Stack Team Lead**
-- Led end-to-end delivery of enterprise-grade applications (MERN, NestJS, Next.js)  
-- Designed CI/CD pipelines & Dockerized environments  
-- Mentored engineers and enforced scalable architecture practices  
+- Led end-to-end delivery of enterprise-grade applications (MERN, NestJS, Next.js).
+- Designed CI/CD pipelines and Dockerized environments.
+- Mentored engineers and enforced scalable architecture practices.
 
 ---
 
-### 🏢 Yak Technologies  
+### 🏢 Yak Technologies
 **Technical Team Lead (Full Stack)**
-- Directed distributed teams and system architecture  
-- Delivered scalable cloud-based applications  
+- Directed distributed teams and system architecture.
+- Delivered scalable cloud-based applications.
 
 ---
 
-### 🏢 Traxim Technologies  
+### 🏢 Traxim Technologies
 **Full Stack Developer**
-- Built high-performance applications using Angular, React & Next.js  
-- Designed scalable system architectures under tight deadlines  
+- Built high-performance applications using Angular, React & Next.js.
+- Designed scalable system architectures under tight deadlines.
 
 ---
 
-### 🏢 Arfa Kareem Tech  
+### 🏢 Arfa Kareem Tech
 **MERN Stack Developer**
-- Developed and optimized full-stack applications  
+- Developed and optimized full-stack applications.
 
 ---
 
-### 🏢 Tech Continuum  
+### 🏢 Tech Continuum
 **Next.js & React Developer**
-- Built modern UI systems and frontend architectures  
+- Built modern UI systems and frontend architectures.
 
 ---
 
 ## 🧩 Key Projects & Architectures
 
-### 🧠 Kalkiva Ecosystem  
-**Lead Backend Engineer (Microservices, TypeScript)**  
-- Architected distributed backend services (API + cron jobs + assistant service)  
-- Designed modular, scalable microservice architecture  
+### 🧠 Kalkiva Ecosystem
+**Lead Backend Engineer (Microservices, TypeScript)**
+- Architected distributed backend services (API + cron jobs + assistant service).
+- Designed modular, scalable microservice architecture.
 
 ---
 
-### 🤖 Yak Bot Platform  
-**Backend & Systems Engineer (NestJS, CI/CD)**  
-- Built backend for AI-agent-based social platform  
-- Designed cron jobs, pipelines & deployment workflows  
+### 🤖 Yak Bot Platform
+**Backend & Systems Engineer (NestJS, CI/CD)**
+- Built backend for AI-agent-based social platform.
+- Designed cron jobs, pipelines & deployment workflows.
 
 ---
 
-### 🏢 Venmor Business Operations  
-**UI / Frontend Lead**  
-- Developed enterprise-grade dashboards & workflows  
-- Focused on UX efficiency & data visualization  
+### 🏢 Venmor Business Operations
+**UI / Frontend Lead**
+- Developed enterprise-grade dashboards & workflows.
+- Focused on UX efficiency & data visualization.
 
 ---
 
-### 🛒 Super Market Brain  
-**Full Stack Lead (React + NestJS)**  
-- Built intelligent inventory & analytics system  
-- Designed role-based scalable architecture  
+### 🛒 Super Market Brain
+**Full Stack Lead (React + NestJS)**
+- Built intelligent inventory & analytics system.
+- Designed role-based scalable architecture.
 
 ---
 
-### ⚽ Threshold Ecosystem  
-**Platform Architect**  
-- Designed multi-tenant sports platform  
-- Built secure role-based systems & DB architecture  
+### ⚽ Threshold Ecosystem
+**Platform Architect**
+- Designed multi-tenant sports platform.
+- Built secure role-based systems & database architecture.
 
 ---
 
-### 🛠️ Technician Assignment System  
-**Full Stack Developer (MERN)**  
-- Built real-time task tracking & admin system  
-- Developed complete end-to-end architecture  
+### 🛠️ Technician Assignment System
+**Full Stack Developer (MERN)**
+- Built real-time task tracking & admin system.
+- Developed complete end-to-end architecture.
 
 ---
 
 ## 📫 Connect
 
 <p align="center">
+  <a href="https://kamranjamal.com">
+    <img src="https://img.shields.io/badge/-Portfolio-00C7B7?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
   <a href="https://linkedin.com/in/kamran-jamal-a0a864378">
-    <img src="https://img.shields.io/badge/-LinkedIn-blue?style=for-the-badge">
+    <img src="https://img.shields.io/badge/-LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:kamrankhanwxr@gmail.com">
-    <img src="https://img.shields.io/badge/-Email-red?style=for-the-badge">
+    <img src="https://img.shields.io/badge/-Email-red?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
   <a href="https://github.com/kamranjamal">
-    <img src="https://img.shields.io/badge/-GitHub-black?style=for-the-badge">
+    <img src="https://img.shields.io/badge/-GitHub-black?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
 
